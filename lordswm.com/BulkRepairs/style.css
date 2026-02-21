@@ -1,0 +1,32 @@
+.lwm_GM_selected_border {
+  border: 2px solid green;
+}
+.lwm_GM_smith_name {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+}
+.lwm_GM_pricing_table {
+  width: min-content;
+  gap: 0.4em 0.4em;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  place-items: center;
+}
+.lwm_GM_pricing_table > button {
+  padding: 1em;
+  width: 70px;
+  border: 1px #5d413a solid;
+  background: none;
+  cursor: pointer;
+  font-size: 9pt;
+  color: #592c08;
+  font-weight: bold;
+  text-decoration: underline;
+  font-family: verdana, geneva, arial cyr;
+}
+input.lwm_GM_repair_price {
+  width: 300px;
+  background: none;
+  border: none;
+}

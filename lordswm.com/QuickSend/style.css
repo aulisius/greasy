@@ -1,0 +1,20 @@
+.lwm_GM_quick_send_dialog {
+  display: flex;
+  flex-direction: column;
+  padding: 2em;
+  margin: 0 1em;
+}
+
+.lwm_GM_quick_send_dialog > li {
+  border: 1px solid;
+  padding: 1em;
+  display: grid;
+  gap: 1em;
+  grid-template-columns: repeat(2, 125px);
+}
+
+.lwm_GM_quick_send_dialog input {
+  background: none;
+  border: none;
+  text-overflow: ellipsis;
+}
